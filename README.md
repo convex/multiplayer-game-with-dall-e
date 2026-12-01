@@ -1,5 +1,5 @@
 # Whose Prompt is it Anyways?
-A fun multiplayer game built on Convex using Dall-E.
+A fun multiplayer game built on Convex using OpenAI image generation.
 
 # What is Convex?
 
